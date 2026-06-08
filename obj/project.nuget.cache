@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9t/VZHd7OAM=",
+  "success": true,
+  "projectFilePath": "/Users/rishi/Dev/heer/heer.csproj",
+  "expectedPackageFiles": [
+    "/Users/rishi/.nuget/packages/microsoft.windowsdesktop.app.ref/10.0.8/microsoft.windowsdesktop.app.ref.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+/Users/rishi/Dev/heer/bin/Debug/net10.0-windows/heer
+/Users/rishi/Dev/heer/bin/Debug/net10.0-windows/heer.deps.json
+/Users/rishi/Dev/heer/bin/Debug/net10.0-windows/heer.runtimeconfig.json
+/Users/rishi/Dev/heer/bin/Debug/net10.0-windows/heer.dll
+/Users/rishi/Dev/heer/bin/Debug/net10.0-windows/heer.pdb
+/Users/rishi/Dev/heer/obj/Debug/net10.0-windows/heer.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rishi/Dev/heer/obj/Debug/net10.0-windows/heer.AssemblyInfoInputs.cache
+/Users/rishi/Dev/heer/obj/Debug/net10.0-windows/heer.AssemblyInfo.cs
+/Users/rishi/Dev/heer/obj/Debug/net10.0-windows/heer.csproj.CoreCompileInputs.cache
+/Users/rishi/Dev/heer/obj/Debug/net10.0-windows/heer.dll
+/Users/rishi/Dev/heer/obj/Debug/net10.0-windows/refint/heer.dll
+/Users/rishi/Dev/heer/obj/Debug/net10.0-windows/heer.pdb
+/Users/rishi/Dev/heer/obj/Debug/net10.0-windows/heer.genruntimeconfig.cache
+/Users/rishi/Dev/heer/obj/Debug/net10.0-windows/ref/heer.dll
